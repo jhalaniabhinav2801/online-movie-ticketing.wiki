@@ -40,6 +40,10 @@ To provide secure integration with other systems.
 # Dashboard
 The system should provide analytics about user behavior, ticket sales, and revenue. 
 
+# Support Offline Viewing
+
+Browser web storage would be used. ( javacripting )
+In furture scope mobile app can have local storage for rendering
 
 
 
