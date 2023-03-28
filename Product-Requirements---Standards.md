@@ -14,6 +14,9 @@ Some of the features we will implement for application
 which will help us in distributing  the traffic across multiple servers to prevent overloading any single server. 
 PostgreSQL database would be used with options of multiple server copies and more connections.
 
+Fault Tolerance and Circuit breaker will also be implemented.
+
+
 # Payment Gateway
 
 The payment gateway should be secure and support various payment methods such as credit cards, PayPal, and other payment gateways.
