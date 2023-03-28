@@ -57,5 +57,11 @@ other parallel tasks would be
 
 Can manage profile and see the booking history
 
+## ADMIN Component
+
+Show dashboard on the partner onboarding, Customers onborading , orders created
+Release payment for the particular partner by selecting active order
+On Behalf editing 
+
 
 
