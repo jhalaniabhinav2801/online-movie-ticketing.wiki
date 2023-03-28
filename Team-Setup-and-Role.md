@@ -6,6 +6,6 @@ Senior devleopers UI  8+ years of experience ,building UI using Material or reac
 Developers , java , spring book
 Devops - Deployment on AWS anc creating pipelines
 Quality for the testing and building Ui automated
-Security - for overall app security on aws , threat modeling and other kind of architecture testing.
+Security - for overall app security on aws , threat modeling and other kind of architecture testing. Also have knowledge of GDPR and Credit card security.
 
 
