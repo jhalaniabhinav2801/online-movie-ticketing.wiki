@@ -28,6 +28,7 @@ Threat Modeling woud also be done for the key components
 2. There would be multiple roles so the component and  APi would have scope defined to roll up to the roles . 
 
 3. Instance Based authorisation specially on the order view, theatre view and editing .
+4. As we are storing personal data and sensitive data we also have to adhere to GDPR
 
 # SMS and Email Integration
 
@@ -44,6 +45,14 @@ The system should provide analytics about user behavior, ticket sales, and reven
 
 Browser web storage would be used. ( javacripting )
 In furture scope mobile app can have local storage for rendering
+
+
+# Region Based Deployment 
+
+To Support multiple reason we will have different deployment and domain for each country. 
+Hence speration of content is achieved via deployment but same codeline.
+
+Any country specific extension / validation is required thos can be achived by country specific exits and UI's which is based on the configuration.
 
 
 
