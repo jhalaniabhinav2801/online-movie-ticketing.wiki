@@ -4,6 +4,8 @@ Welcome to the online-movie-ticketing wiki!
 
 Provide an application which allows the Movie theatre partners  to register there theatres along with  the seats, category and prcing along with the seat map in various geo location across a county. Also the users can book a ticket, reserve a seat accordingly and do the payment accordingly.
 
+Generating keys/tokens to integrate with Threatre admin app for integration if requried
+
 Out of scope : Offers on tickets, marketing , Integration with distributor for new releases, integration with other facilities provided by theatres like cafe .. mobile apps
 
 # High Level Product Components
@@ -16,6 +18,8 @@ Theatre address will also have google pin attached for geo location based search
 Payment gateway to transfer the booking amount based on the subscription
 
 Integration with our payment gateway to pay subscription fees ( for the initial scope only one plan upfront fees )
+
+
 
 ## Partner Theatre Screen show management
 
