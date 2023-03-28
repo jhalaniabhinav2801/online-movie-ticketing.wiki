@@ -6,6 +6,7 @@ Provide an application which allows the Movie theatre partners  to register ther
 
 Generating keys/tokens to integrate with Threatre admin app for integration if requried
 
+
 Out of scope : Offers on tickets, marketing , Integration with distributor for new releases, integration with other facilities provided by theatres like cafe .. mobile apps
 
 # High Level Product Components
@@ -31,6 +32,12 @@ Also provide seat availability view
 ## Partner View on the order management
 
 This module provide a view to the partner to see all the orders which are generated and for which payment has been released. Possibility to provide multiple dashbard and searches
+
+## Partner Offline Requirement
+Should be able to download for offline viewing on there maching for a given range of date
+1. Future shows
+2. Revenue / ticket sales
+3. Availability of seats in all theatres / screen
 
 
 ## Ticket Booking System
