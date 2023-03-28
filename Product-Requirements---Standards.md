@@ -8,8 +8,9 @@ Our choice of preferenc would be Material UI ,  is an open source library of UI 
 
 
 Some of the features we will implement for application
-1. Load Balancing 
-2. CDN
+1. Auto Scaling
+2. Load Balancing 
+3. CDN
 which will help us in distributing  the traffic across multiple servers to prevent overloading any single server. 
 PostgreSQL database would be used with options of multiple server copies and more connections.
 
@@ -38,4 +39,12 @@ To provide secure integration with other systems.
 
 # Dashboard
 The system should provide analytics about user behavior, ticket sales, and revenue. 
+
+
+
+
+
+
+
+
 
