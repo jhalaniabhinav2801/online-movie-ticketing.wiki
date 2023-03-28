@@ -7,4 +7,4 @@ Based on the scope of work and Product standard/Defintions we have taken followi
 
 3. API : Java SpringBoot based API  
 
-4. Database : PostgreSQL on AWS , for native support and multiple options of scalability
+4. Database : PostgreSQL on AWS , for native support and multiple options of scalability .. RDS on AWS
